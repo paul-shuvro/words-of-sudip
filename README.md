@@ -1,5 +1,3 @@
-Here's a README you can add to the repository as `README.md`. Copy the text below into a new file with that name.
-
 ````markdown
 # WordsOfSudip
 
