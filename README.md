@@ -2,7 +2,7 @@
 # WordsOfSudip
 
 A personal English vocabulary notebook for building B1 to C2 fluency. Save words, phrases, idioms, and collocations with clear meanings and example sentences, then search, filter, and track what you have mastered.
----
+
 ## Features
 
 ### Vocabulary notebook
