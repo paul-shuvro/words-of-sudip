@@ -6,8 +6,6 @@ A personal English vocabulary notebook for building B1 to C2 fluency. Save words
 **Live page:** `https://<your-username>.github.io/words-of-sudip/`
 
 ---
-![My notebook](screenshot.png)
-
 ## Features
 
 ### Vocabulary notebook
